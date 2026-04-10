@@ -38,6 +38,11 @@ reports/
 *.pdf
 nvme_fleet_results_*.csv
 
+# Required runtime artifacts (backend expects these at repo root)
+!nvme_model.pkl
+!nvme_model_final.pkl
+!nvme_encoders.pkl
+
 # --- Node / Next.js ---
 node_modules/
 .next/
