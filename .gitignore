@@ -1,0 +1,64 @@
+# --- Secrets / env ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+.envdir/
+*.egg-info/
+dist/
+build/
+
+# --- Jupyter / data science ---
+.ipynb_checkpoints/
+
+# --- Model artifacts / generated outputs ---
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+reports/
+*.pdf
+nvme_fleet_results_*.csv
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+.npm/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# --- Vercel / deployment ---
+.vercel/
+
+# Keep datasets in git unless you intentionally remove them.
+# If you want to ignore all CSV files, add: *.csv

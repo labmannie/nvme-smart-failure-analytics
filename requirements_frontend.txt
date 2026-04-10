@@ -1,0 +1,10 @@
+﻿# Python backend dependencies (Flask API + training)
+pandas
+numpy
+joblib
+scikit-learn
+imbalanced-learn
+flask
+flask-cors
+reportlab
+gunicorn
